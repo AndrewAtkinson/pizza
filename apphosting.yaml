@@ -1,0 +1,10 @@
+runConfig:
+  minInstances: 0
+  maxInstances: 1
+# No secrets: recipes and saved plans stay in the visitor's own browser.
+
+env:
+  # PostHog (usage + error tracking, EU). The project key is public by design:
+  # it can only send events. Needed at build time for the browser code.
+  - variable: NEXT_PUBLIC_POSTHOG_KEY
+    value: phc_ug5tqMV47bHgaPeERcb8sFcqeNd5ReCRPJtnjqm3TDTg

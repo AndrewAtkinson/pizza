@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+/* Design B, "Dark oven": warm charcoal, one ember orange. */
+@theme {
+  --font-sans: var(--font-inter), system-ui, sans-serif;
+  --font-display: var(--font-grotesk), var(--font-inter), system-ui, sans-serif;
+  --color-ground: #121110;
+  --color-card: #1b1917;
+  --color-raised: #24211e;
+  --color-edge: #2c2926;
+  --color-line: #3a3632;
+  --color-ink: #f3efe9;
+  --color-muted: #a8a097;
+  --color-ember: #ff7a3d;
+  --color-ember-deep: #2a1a12;
+  --color-ember-soft: #ffb48a;
+  --color-on-ember: #1a0e07;
+}
+
+html,
+body {
+  background: var(--color-ground);
+  color: var(--color-ink);
+  color-scheme: dark;
+}
+
+body {
+  -webkit-tap-highlight-color: transparent;
+}
+
+.no-scrollbar {
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+input[type="range"] {
+  accent-color: var(--color-ember);
+}
+
+@media print {
+  html,
+  body {
+    background: #fff;
+    color: #000;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .print-plain {
+    background: #fff !important;
+    color: #000 !important;
+    border-color: #ccc !important;
+  }
+}
